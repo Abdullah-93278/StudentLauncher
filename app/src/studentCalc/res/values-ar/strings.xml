@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StudentLauncher Calc</string>
+    <string name="tool_casio">fx-991ES PLUS</string>
+    <string name="edition_calc_badge">إصدار Calc</string>
+    <string name="casio_loading">جارٍ التحميل…</string>
+</resources>
